@@ -222,3 +222,10 @@ h3{line-height:1.2}
  .sgomberi-step > .mobile-disclosure-panel{padding-top:20px}
 }
 @media(prefers-reduced-motion:reduce){.mobile-disclosure-mark svg{transition:none}}
+
+/* Homepage copy: keep the email line readable and the alternatives text in normal flow. */
+#top.hero:not(.purchases-hero) .hero-resource-links{display:block}
+#top.hero:not(.purchases-hero) .hero-resource-links a{display:inline;min-height:0;cursor:pointer}
+.assurance .alternatives-prose{margin-bottom:48px;text-align:left}
+.assurance .alternatives-prose p{max-width:72ch}
+.assurance .alternatives-prose p+p{margin-top:1.2em}
