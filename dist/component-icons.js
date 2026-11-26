@@ -115,13 +115,13 @@
   }, { threshold: .01 });
   if (arrow) observer.observe(arrow);
 
-  // Start the same check animation as hover when the green card has arrived,
-  // rather than letting it finish while only one corner is entering the stage.
+  // Start the check animation when the positive box enters the viewport.
   let checkObserver;
   function observeCheck() {
     if (!check) return;
     checkObserver?.disconnect();
-    const card = check.closest('.service-card');
+    const card = check.closest('.alternative-card-positive, .service-card');
+    if (!card) return;
     const headerHeight = document.querySelector('.site-header').getBoundingClientRect().height;
     const availableHeight = window.innerHeight - headerHeight;
     const threshold = Math.min(.85, Math.max(.15, availableHeight * .65 / card.offsetHeight));

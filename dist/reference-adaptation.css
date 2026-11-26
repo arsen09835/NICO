@@ -223,9 +223,27 @@ h3{line-height:1.2}
 }
 @media(prefers-reduced-motion:reduce){.mobile-disclosure-mark svg{transition:none}}
 
-/* Homepage copy: keep the email line readable and the alternatives text in normal flow. */
+/* Homepage email, intro panel, and alternatives. */
 #top.hero:not(.purchases-hero) .hero-resource-links{display:block}
 #top.hero:not(.purchases-hero) .hero-resource-links a{display:inline;min-height:0;cursor:pointer}
-.assurance .alternatives-prose{margin-bottom:48px;text-align:left}
-.assurance .alternatives-prose p{max-width:72ch}
-.assurance .alternatives-prose p+p{margin-top:1.2em}
+#introduzione.home-intro{background:var(--reference-gray)}
+#introduzione.home-intro .intro-content h2{max-width:36ch}
+#introduzione.home-intro .intro-paragraph-box{display:block;max-width:880px;padding:clamp(24px,3vw,42px);background:var(--reference-white)}
+#introduzione.home-intro .intro-paragraph-box p{max-width:66ch}
+#garanzia.assurance{background:var(--reference-white)}
+#garanzia.assurance .alternatives-prose{margin-bottom:0;text-align:left}
+#garanzia.assurance .alternatives-lead{max-width:72ch;margin:0 0 clamp(28px,3vw,40px)}
+#garanzia.assurance .alternatives-lead strong{font-weight:700}
+#garanzia .alternatives-cards{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:24px}
+#garanzia .alternative-card{min-width:0;padding:clamp(26px,2.8vw,38px);background:var(--reference-light);border:0;border-left:1px solid #7d292f;border-bottom:1px solid #7d292f}
+#garanzia .alternative-card h3{font-size:29.124px;line-height:1.2;margin:0 0 18px}
+#garanzia .alternative-card p{max-width:72ch}
+#garanzia .alternative-card p+p{margin-top:1.2em}
+#garanzia .alternative-card-positive{grid-column:1/-1;border-left:2px solid #315e40;border-bottom:2px solid #315e40}
+#garanzia .alternative-card-heading{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+#garanzia .alternative-card-heading h3{margin:0;color:#315e40}
+#garanzia .alternative-card-heading .service-check{position:static;display:block;flex:none;width:31.2px;height:31.2px;color:#315e40}
+@media(max-width:900px){
+ #garanzia .alternatives-cards{grid-template-columns:minmax(0,1fr)}
+ #garanzia .alternative-card-positive{grid-column:auto}
+}
